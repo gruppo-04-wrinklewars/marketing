@@ -1,0 +1,7 @@
+# File temporanei e metadati di sistema
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+~$*
