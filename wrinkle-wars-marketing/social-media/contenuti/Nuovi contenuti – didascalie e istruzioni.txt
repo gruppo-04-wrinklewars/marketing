@@ -41,6 +41,6 @@ Rubrica: Torneo della domenica · Discord + storie Instagram · dal 13 dicembre
 Messaggio da pubblicare con il banner:
 🏆 Torneo della domenica: chi perde va a letto presto!
 1️⃣ Iscriviti qui in #torneo-della-domenica entro sabato sera
-2️⃣ Scegli uno dei tuoi mazzi: resta bloccato fino alla fine della sfida
+2️⃣ Scegli uno dei tuoi mazzi: il portale ne salva una copia per la sfida, e il mazzo resta bloccato solo durante la battaglia
 3️⃣ Le partite si giocano da sole: la cronologia arriva nel canale
 Nota: il nome del canale #torneo-della-domenica è una proposta; va creato sul server se non esiste già.
