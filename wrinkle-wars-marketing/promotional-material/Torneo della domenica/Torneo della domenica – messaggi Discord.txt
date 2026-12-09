@@ -1,8 +1,7 @@
 TORNEO DELLA DOMENICA – MESSAGGI DISCORD
 Discord serve solo per la community: si gioca sempre e solo sul portale, nel browser.
 Copia e incolla i messaggi così come sono: il grassetto (**) e le menzioni funzionano su Discord.
-Prima di pubblicare, il gruppo decide e scrive al posto delle [parentesi quadre]:
-come si conta la classifica e se c'è un premio. Non promettere premi che il gioco non ha.
+Prima di pubblicare, il gruppo decide e scrive al posto delle [parentesi quadre] come si conta la classifica.
 
 ────────────────────────────────
 1) CANALE #annunci  ·  sabato 12 dicembre, ore 18:00  ·  allega «Torneo della domenica – banner Discord.png»
@@ -16,7 +15,6 @@ Chi perde va a letto presto. 🛏️
 3. Lunedì qui su Discord annunciamo la classifica e i campioni della settimana.
 
 **Come si vince:** [regola della classifica, per esempio: conta le vittorie di domenica]
-**Premio:** [premio, oppure togli questa riga]
 
 Gioca qui 👉 https://wrinkle-wars-game-2026.onrender.com
 Le regole complete sono nel Regolamento del sito.
